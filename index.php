@@ -288,11 +288,11 @@ $formSecure      = $_POST['smtp_secure'] ?? ($verifiedCreds['smtp_secure'] ?? ($
                             <p class="text-xs text-slate-400 mt-1">Hyphens/spaces are automatically stripped during authentication.</p>
                         </div>
 
-                        <!-- Optional SMTP Server Settings -->
-                        <details class="bg-slate-50 rounded-lg border border-slate-200 p-3">
-                            <summary class="text-xs font-medium text-slate-600 cursor-pointer select-none">
+                        <!-- SMTP Server Settings (Always Open) -->
+                        <div class="bg-slate-50 rounded-lg border border-slate-200 p-3">
+                            <div class="text-xs font-medium text-slate-600">
                                 SMTP Server Settings (<?php echo htmlspecialchars($formHost); ?> : <?php echo (int) $formPort; ?> / <?php echo strtoupper(htmlspecialchars($formSecure)); ?>)
-                            </summary>
+                            </div>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
                                 <div class="sm:col-span-3">
                                     <label for="smtp_host" class="block text-xs font-medium text-slate-600 mb-1">SMTP Host</label>
@@ -315,7 +315,7 @@ $formSecure      = $_POST['smtp_secure'] ?? ($verifiedCreds['smtp_secure'] ?? ($
                                     </select>
                                 </div>
                             </div>
-                        </details>
+                        </div>
 
                         <button type="submit" id="verify-smtp-btn"
                             class="w-full bg-sky-700 hover:bg-sky-800 disabled:opacity-75 disabled:cursor-wait text-white font-medium py-2.5 px-4 rounded-lg shadow-sm transition duration-150 flex items-center justify-center gap-2 text-sm">
